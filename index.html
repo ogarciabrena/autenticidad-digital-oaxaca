@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Autenticidad Digital — Un certificado por pieza</title>
+<meta name="description" content="La falta de autenticidad en la artesanía mexicana no es un problema de calidad, es un problema de información. Un sistema de token + QR de bajo costo para resolverlo.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="#" class="nav-brand">autenticidad<span>.</span>digital</a>
+    <ul class="nav-links">
+      <li><a href="#problema">El problema</a></li>
+      <li><a href="#hueco">El hueco legal</a></li>
+      <li><a href="#solucion">La solución</a></li>
+      <li><a href="#stack">Cómo se construye</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">El costo real de no saber</span>
+      <h1>Nadie paga por una artesanía falsa. <em>Paga por no poder distinguirla.</em></h1>
+      <p>En el momento de la compra, el comprador y el vendedor casi nunca tienen la misma información sobre una pieza. Esa diferencia —quién sabe qué, y quién no puede verificarlo— es la que hoy están explotando las réplicas industriales. Un certificado digital por pieza cierra ese hueco, a un costo casi nulo.</p>
+      <div style="display:flex; gap:14px; flex-wrap:wrap;">
+        <a href="#problema" class="btn btn-primary">Ver el problema</a>
+        <a href="#solucion" class="btn btn-ghost">Ver la propuesta</a>
+      </div>
+    </div>
+    <div class="resolve-stage">
+      <div class="grid-frame">
+        <div class="noise-grid" id="noise-grid"></div>
+      </div>
+      <p class="resolve-caption" id="resolve-caption">Así se ve comprar sin poder verificar. <span style="opacity:0.7;">Pasa el cursor.</span></p>
+    </div>
+  </div>
+</header>
+
+<section id="problema">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Lo que ya está pasando</span>
+      <h2>La falsificación ya no es un riesgo. Es el modelo de negocio de alguien más.</h2>
+      <p>Esto no es una hipótesis — son cifras reportadas por cámaras comerciales mexicanas en 2026.</p>
+    </div>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <span class="stat-num">~20%</span>
+        <p>de lo que representa la industria artesanal dentro del PIB cultural de México — un sector grande, y por eso mismo, un blanco grande.</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">80%</span>
+        <p>de desplazamiento en ventas que reportan artesanos frente a réplicas producidas en serie, según cámaras de comercio.</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">IA</span>
+        <p>Empresas ya usan inteligencia artificial para replicar diseños tradicionales —molcajetes, huipiles, textiles— y los reetiquetan fraudulentamente como "Hecho en México".</p>
+      </div>
+    </div>
+    <p class="problem-quote">El comprador que termina con una pieza falsa casi nunca lo sabe. No fue engañado por falta de cuidado — fue engañado porque no existía ninguna forma accesible de verificar la pieza antes de pagar.</p>
+  </div>
+</section>
+
+<section id="hueco" style="background:var(--surface-2);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Lo que ya existe (y a quién no le alcanza)</span>
+      <h2>La Denominación de Origen protege al gremio. No certifica tu pieza.</h2>
+      <p>México ya tiene mecanismos legales fuertes — pero están pensados para proteger una categoría completa, no para que un comprador verifique la pieza específica que tiene enfrente.</p>
+    </div>
+    <div class="gap-grid">
+      <div class="gap-card">
+        <h3>Denominación de Origen / Indicación Geográfica <span class="tag">Institucional</span></h3>
+        <p>Protege legalmente a toda una región o categoría —los alebrijes de Oaxaca ya cuentan con Indicación Geográfica desde 2020—, pero el trámite es lento, colectivo, y no le dice nada al comprador sobre la pieza individual frente a él.</p>
+      </div>
+      <div class="gap-card">
+        <h3>Certificado digital por pieza <span class="tag">Individual</span></h3>
+        <p>Un taller pequeño no puede tramitar una Indicación Geográfica por su cuenta, pero sí puede darle a cada pieza que produce un código verificable, en cuestión de días y a costo casi nulo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="solucion">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">La propuesta</span>
+      <h2>Un token por pieza. Un QR que lo hace verificable.</h2>
+      <p>No se necesita criptomoneda, wallet, ni cuota de gas. "Token" aquí quiere decir algo mucho más simple: un identificador único, imposible de reutilizar, ligado a una ficha pública.</p>
+    </div>
+    <div class="solution-grid">
+      <div class="solution-step">
+        <span class="num">01</span>
+        <h3>Se registra la pieza</h3>
+        <p>El taller sube foto, taller, pueblo y fecha a una hoja de cálculo — sin sistemas nuevos que aprender.</p>
+      </div>
+      <div class="solution-step">
+        <span class="num">02</span>
+        <h3>Se genera el token</h3>
+        <p>Un script crea un código único e irrepetible y el QR que lo representa.</p>
+      </div>
+      <div class="solution-step">
+        <span class="num">03</span>
+        <h3>Se imprime y se pega</h3>
+        <p>El QR va en una etiqueta física, en la pieza o su empaque, lista para venderse.</p>
+      </div>
+      <div class="solution-step">
+        <span class="num">04</span>
+        <h3>El comprador verifica</h3>
+        <p>Escanea antes de pagar y ve la ficha pública: quién la hizo, dónde, y desde cuándo existe ese registro.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack" style="background:var(--surface-2);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Por qué esto es viable a bajo costo</span>
+      <h2>El "libro mayor" ya existe — se llama historial de Git</h2>
+      <p>Cada vez que se registra una pieza nueva, el cambio se guarda como un commit. Cada commit trae su propio sello de tiempo y un hash criptográfico encadenado al anterior — así que alterar un registro viejo sin dejar rastro deja de ser posible, sin montar ninguna blockchain de verdad.</p>
+    </div>
+    <div class="ledger-card">
+      <div class="ledger-row head"><span>Folio</span><span>Taller</span><span>Fecha</span><span>Hash del registro</span></div>
+      <div class="ledger-row"><span>0031</span><span>Los Nahuales</span><span>03 jun 26</span><span class="ledger-hash">a1f8e0c2b6d94...</span></div>
+      <div class="ledger-row"><span>0032</span><span>El Bosque Encendido</span><span>05 jun 26</span><span class="ledger-hash">7c3d9f21e08ab...</span></div>
+      <div class="ledger-row"><span>0033</span><span>Los Nahuales</span><span>07 jun 26</span><span class="ledger-hash">e94b1a70cd452...</span></div>
+    </div>
+    <p style="margin-top:18px; font-size:0.85rem;">Ejemplo ilustrativo — el sistema real generaría estos folios y hashes automáticamente con cada registro.</p>
+    <div class="stack-row">
+      <span class="stack-pill"><strong>Google Sheets</strong> — base de datos</span>
+      <span class="stack-pill"><strong>Apps Script</strong> — genera token + QR</span>
+      <span class="stack-pill"><strong>GitHub Pages</strong> — ficha pública gratis</span>
+      <span class="stack-pill"><strong>Git log</strong> — registro a prueba de alteraciones</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta-band">
+      <span class="eyebrow">Paquete Autenticidad Digital</span>
+      <h2>¿Le damos a tus talleres un certificado que sí se puede verificar?</h2>
+      <p>Aplica al mismo esquema para alebrijes, tapetes, mezcal o cualquier oficio donde una etiqueta ya no basta.</p>
+      <a href="#" class="btn btn-primary">Platiquemos del piloto</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Sitio de demostración — Paquete Autenticidad Digital · OGB Consulting</p>
+    <p>Cifras del problema citadas de reportes de cámaras comerciales mexicanas, 2026.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
